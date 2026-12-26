@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NEO SANDBOX BRASIL</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="game"></canvas>
+<div id="skyShade"></div>
+<div id="crosshair"></div>
+<div id="damage"></div>
+<div id="hud">
+  <div id="brand"><b>NEO</b><span>SANDBOX</span></div>
+  <div id="topBar"><div><i class="sun"></i><span id="time">18:42</span></div><div><i class="rainDrop"></i><span id="weather">TEMPO LIMPO</span></div></div>
+  <div id="quest"><small>MISSÃO ATIVA</small><b id="questTitle">Supere o distúrbio</b><p id="questText">Conquiste o centro da cidade</p><div class="bar"><i id="questBar"></i></div></div>
+  <div id="stats"><div class="stat"><span>VIDA</span><b id="hp">100</b><i><em id="hpBar"></em></i></div><div class="stat"><span>ENERGIA</span><b id="energy">100</b><i><em id="energyBar"></em></i></div></div>
+  <div id="hotbar"><div class="slot active" data-item="Pistola"><span>1</span><b>PISTOLA</b></div><div class="slot" data-item="Ácido"><span>2</span><b>ÁCIDO</b></div><div class="slot" data-item="Gelo"><span>3</span><b>GELO</b></div><div class="slot" data-item="Atômica"><span>4</span><b>ATÔMICA</b></div><div class="slot" data-item="Laser"><span>5</span><b>LASER</b></div></div>
+  <div id="minimap"><canvas id="map" width="190" height="190"></canvas><div class="mapRing"></div><b>N</b></div>
+  <div id="controls"><b>WASD</b> MOVER &nbsp; <b>SHIFT</b> CORRER &nbsp; <b>E</b> ENTRAR &nbsp; <b>ESP</b> JUNTAR</div>
+  <button id="cameraBtn">VISÃO <b>1ª PESSOA</b></button>
+  <div id="toast"></div>
+</div>
+<div id="start"><div class="panel"><small>NEO DISTRICT // 2049</small><h1>NEO<br><em>SANDBOX</em></h1><p>City sandbox • Open world • IA ativa</p><button id="play">ENTRAR NO MUNDO</button></div></div>
+<div id="mobile"><div class="dpad"><button data-key="KeyW">▲</button><button data-key="KeyA">◀</button><button data-key="KeyS">▼</button><button data-key="KeyD">▶</button></div><button id="jump">PULAR</button></div>
+<script type="module" src="game.js"></script>
+</body></html>
